@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="" label="Leave" language="en" table="u_leave">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element/>
+            <help/>
+            <hint/>
+            <label>Leave</label>
+            <language>en</language>
+            <name>u_leave</name>
+            <plural>Leaves</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-05-23 03:40:03</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>Leave</sys_name>
+            <sys_package display_value="Narayana Clg" source="01628c95c38d0f505557973ed4013135">01628c95c38d0f505557973ed4013135</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Narayana Clg">01628c95c38d0f505557973ed4013135</sys_scope>
+            <sys_update_name>sys_documentation_u_leave__en</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-05-23 03:40:03</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

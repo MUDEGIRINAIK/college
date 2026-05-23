@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="fbd28cd5c38d0f505557973ed4013147" label="Leave" max_length="40" name="u_leave" type="collection">
+        <element label="NAME" max_length="40" name="u_name" type="string"/>
+        <element label="College" max_length="40" name="u_college" type="string"/>
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="u_number" type="string"/>
+        <element label="Roll No" max_length="40" name="u_roll_no" type="string"/>
+    </element>
+</database>
